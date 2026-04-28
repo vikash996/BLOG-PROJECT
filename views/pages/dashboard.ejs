@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+
+  <%- include("../partials/navbar") %>
+
+  <h2>Dashboard</h2>
+
+  <h3>All Posts</h3>
+
+  <% posts.forEach(function(post){ %>
+    <div style="border:1px solid black; margin:10px; padding:10px;">
+      <h4>
+        <a href="/post/<%= post._id %>"><%= post.title %></a>
+      </h4>
+      <p><%= post.content %></p>
+      <small>By: <%= post.author.name %></small>
+    </div>
+  <% }) %>
+
+  <%- include("../partials/footer") %>
+
+</body>
+</html>

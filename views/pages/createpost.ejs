@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Post</title>
+</head>
+<body>
+
+    <%- include("../partials/navbar") %>
+
+    <h2>Create New Post</h2>
+
+    <form action="/create-post" method="POST">
+        <input type="text" name="title" placeholder="Enter title">
+        <br><br>
+        <textarea name="content" placeholder="Enter content"></textarea>
+        <br><br>
+        <button type="submit">Post</button>
+    </form>
+
+    <%- include("../partials/footer") %>
+
+</body>
+</html>

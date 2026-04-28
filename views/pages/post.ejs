@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Single Post</title>
+</head>
+<body>
+
+    <%- include("../partials/navbar") %>
+
+    <h1><%= post.title %></h1>
+
+    <p><%= post.content %></p>
+
+    <h3>By: <%= post.author.name %></h3>
+
+    <a href="/dashboard">Back to Dashboard</a>
+
+    <%- include("../partials/footer") %>
+
+</body>
+</html>
